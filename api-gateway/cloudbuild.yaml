@@ -21,7 +21,7 @@ steps:
       - asia-south2-docker.pkg.dev/$PROJECT_ID/docker-registry/$_SERVICE_NAME:$COMMIT_SHA
 
   # Step 3: Push the new Cloud Run revision
-  - name: gcr.io/google.com/cloudsdktool/cloud-sdk@sha256:a66a652919f6e62c81559502b5900e20db810a9e46da4f6ec5ca5890d6886120
+  - name: gcr.io/google.com/cloudsdktool/cloud-sdk@sha256:d21722b957f804efecb4a90db266e08e57fbcd326442e8d395c58715bb4c3123
     entrypoint: gcloud
     args:
       - run
